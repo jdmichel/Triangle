@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+
+# bench/c build outputs
+bench/c/*.exe
+bench/c/*.obj
+bench/c/*.pdb
+bench/c/*.ilk
+bench/c/prof/
